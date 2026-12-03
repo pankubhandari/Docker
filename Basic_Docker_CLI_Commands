@@ -1,7 +1,7 @@
 Here are some basic Docker CLI commands that you can use:
 
-docker run: starts a new container from an image
-docker ps: lists all running containers
+**docker run:** starts a new container from an image
+**docker ps:** lists all running containers
 docker stop: stops a running container
 docker rm: removes a stopped container
 docker images: lists all local images
